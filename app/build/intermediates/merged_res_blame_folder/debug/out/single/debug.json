@@ -1,0 +1,18 @@
+[
+    {
+        "merged": "/home/ghost/.gradle/daemon/8.5/com.howling.radar.app-merged_res-4:/raw_sonar_ping.mp3.flat",
+        "source": "/home/ghost/.gradle/daemon/8.5/com.howling.radar.app-main-6:/raw/sonar_ping.mp3"
+    },
+    {
+        "merged": "/home/ghost/.gradle/daemon/8.5/com.howling.radar.app-merged_res-4:/drawable_terminal_bg.xml.flat",
+        "source": "/home/ghost/.gradle/daemon/8.5/com.howling.radar.app-main-6:/drawable/terminal_bg.xml"
+    },
+    {
+        "merged": "com.howling.radar.app-merged_res-4:/layout_activity_main.xml.flat",
+        "source": "com.howling.radar.app-main-6:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/home/ghost/.gradle/daemon/8.5/com.howling.radar.app-merged_res-4:/layout_activity_main.xml.flat",
+        "source": "/home/ghost/.gradle/daemon/8.5/com.howling.radar.app-main-6:/layout/activity_main.xml"
+    }
+]

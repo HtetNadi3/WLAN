@@ -1,0 +1,7 @@
+#Fri Feb 13 15:46:54 MMT 2026
+base.0=/home/ghost/Desktop/Coding_time/howlingapp/app/build/intermediates/dex/debug/mergeProjectDexDebug/1/classes.dex
+base.1=/home/ghost/Desktop/Coding_time/howlingapp/app/build/intermediates/dex/debug/mergeProjectDexDebug/0/classes.dex
+path.0=1/classes.dex
+path.1=0/classes.dex
+renamed.0=classes.dex
+renamed.1=classes2.dex

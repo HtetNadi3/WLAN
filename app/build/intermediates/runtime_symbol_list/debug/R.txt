@@ -1,0 +1,5 @@
+int drawable terminal_bg 0x7f010000
+int id bottomPanel 0x7f020000
+int id radarView 0x7f020001
+int layout activity_main 0x7f030000
+int raw sonar_ping 0x7f040000

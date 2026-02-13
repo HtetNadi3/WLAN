@@ -1,0 +1,55 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.howling.radar"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+11-->/home/ghost/Desktop/Coding_time/howlingapp/app/src/main/AndroidManifest.xml:5:5-79
+11-->/home/ghost/Desktop/Coding_time/howlingapp/app/src/main/AndroidManifest.xml:5:22-76
+12    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+12-->/home/ghost/Desktop/Coding_time/howlingapp/app/src/main/AndroidManifest.xml:6:5-81
+12-->/home/ghost/Desktop/Coding_time/howlingapp/app/src/main/AndroidManifest.xml:6:22-78
+13    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+13-->/home/ghost/Desktop/Coding_time/howlingapp/app/src/main/AndroidManifest.xml:7:5-76
+13-->/home/ghost/Desktop/Coding_time/howlingapp/app/src/main/AndroidManifest.xml:7:22-73
+14    <uses-permission android:name="android.permission.CHANGE_WIFI_STATE" />
+14-->/home/ghost/Desktop/Coding_time/howlingapp/app/src/main/AndroidManifest.xml:8:5-76
+14-->/home/ghost/Desktop/Coding_time/howlingapp/app/src/main/AndroidManifest.xml:8:22-73
+15    <uses-permission
+15-->/home/ghost/Desktop/Coding_time/howlingapp/app/src/main/AndroidManifest.xml:10:5-11:71
+16        android:name="android.permission.NEARBY_WIFI_DEVICES"
+16-->/home/ghost/Desktop/Coding_time/howlingapp/app/src/main/AndroidManifest.xml:10:22-75
+17        android:usesPermissionFlags="neverForLocation" />
+17-->/home/ghost/Desktop/Coding_time/howlingapp/app/src/main/AndroidManifest.xml:11:22-68
+18
+19    <application
+19-->/home/ghost/Desktop/Coding_time/howlingapp/app/src/main/AndroidManifest.xml:13:5-21:19
+20        android:debuggable="true"
+21        android:extractNativeLibs="false"
+22        android:label="Howling Wave" >
+22-->/home/ghost/Desktop/Coding_time/howlingapp/app/src/main/AndroidManifest.xml:14:9-37
+23        <activity
+23-->/home/ghost/Desktop/Coding_time/howlingapp/app/src/main/AndroidManifest.xml:15:9-20:20
+24            android:name="com.howling.radar.MainActivity"
+24-->/home/ghost/Desktop/Coding_time/howlingapp/app/src/main/AndroidManifest.xml:15:19-47
+25            android:exported="true" >
+25-->/home/ghost/Desktop/Coding_time/howlingapp/app/src/main/AndroidManifest.xml:15:48-71
+26            <intent-filter>
+26-->/home/ghost/Desktop/Coding_time/howlingapp/app/src/main/AndroidManifest.xml:16:13-19:29
+27                <action android:name="android.intent.action.MAIN" />
+27-->/home/ghost/Desktop/Coding_time/howlingapp/app/src/main/AndroidManifest.xml:17:17-69
+27-->/home/ghost/Desktop/Coding_time/howlingapp/app/src/main/AndroidManifest.xml:17:25-66
+28
+29                <category android:name="android.intent.category.LAUNCHER" />
+29-->/home/ghost/Desktop/Coding_time/howlingapp/app/src/main/AndroidManifest.xml:18:17-77
+29-->/home/ghost/Desktop/Coding_time/howlingapp/app/src/main/AndroidManifest.xml:18:27-74
+30            </intent-filter>
+31        </activity>
+32    </application>
+33
+34</manifest>

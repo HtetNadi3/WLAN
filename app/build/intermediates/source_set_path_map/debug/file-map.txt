@@ -1,0 +1,7 @@
+com.howling.radar.app-pngs-0 /home/ghost/Desktop/Coding_time/howlingapp/app/build/generated/res/pngs/debug
+com.howling.radar.app-resValues-1 /home/ghost/Desktop/Coding_time/howlingapp/app/build/generated/res/resValues/debug
+com.howling.radar.app-packageDebugResources-2 /home/ghost/Desktop/Coding_time/howlingapp/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+com.howling.radar.app-packageDebugResources-3 /home/ghost/Desktop/Coding_time/howlingapp/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+com.howling.radar.app-merged_res-4 /home/ghost/Desktop/Coding_time/howlingapp/app/build/intermediates/merged_res/debug
+com.howling.radar.app-debug-5 /home/ghost/Desktop/Coding_time/howlingapp/app/src/debug/res
+com.howling.radar.app-main-6 /home/ghost/Desktop/Coding_time/howlingapp/app/src/main/res

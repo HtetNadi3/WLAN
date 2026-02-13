@@ -1,0 +1,5 @@
+com.howling.radar:id/radarView = 0x7f020001
+com.howling.radar:raw/sonar_ping = 0x7f040000
+com.howling.radar:layout/activity_main = 0x7f030000
+com.howling.radar:id/bottomPanel = 0x7f020000
+com.howling.radar:drawable/terminal_bg = 0x7f010000
